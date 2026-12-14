@@ -1,76 +1,49 @@
-# **📌 DevOps Zero to Hero: Docker, K8s, Azure, CI/CD & Projects**  
+# DevOps for Beginners: Docker, K8s, AWS & Azure + 4 Projects
 
-Welcome to the **GitHub repository** for the **DevOps Zero to Hero** course! 🎉  
+The course repository for the Udemy course **DevOps for Beginners: Docker, K8s, AWS & Azure + 4 Projects** by Pravin Mishra.
 
-This repository serves as a **structured guide** for all students, providing:  
-✅ **Detailed theory** (lecture notes)  
-✅ **Hands-on exercises** (step-by-step instructions)  
-✅ **Assignments** (real-world scenarios)  
-✅ **Quiz questions** (self-assessment)  
+Here you find everything you need for the labs and assignments: setup guides, one folder per section with the assignment briefs, a troubleshooting guide, and the place to share your own work.
 
-Whether you're following the **Udemy video lectures** or revisiting concepts, this repo will be your **single reference point** for mastering **Git, GitHub, and DevOps workflows**.  
+## Start here
 
----
+1. Set up your computer. Follow the guide for your system:
+   - [Windows setup](setup/WINDOWS.md) — WSL, Ubuntu and VS Code
+   - [Mac setup](setup/MAC.md) — Terminal, Git and VS Code
+2. Download this repository:
+   ```bash
+   cd ~
+   git clone https://github.com/pravinmishraaws/DevOps-for-Beginners-Docker-K8s-AWS-Azure-4-Projects.git
+   ```
+3. Something does not work? Open [setup/TROUBLESHOOTING.md](setup/TROUBLESHOOTING.md).
+4. Still stuck? Ask in the course Q&A, using the [question template](QA-GUIDELINES.md).
 
-## **📖 Course Structure in This Repository**  
+## What is in this repository
 
-Each lecture has **detailed documentation**, including **theory, hands-on practice, and assignments**.  
+| Folder | What it holds |
+|---|---|
+| [`setup/`](setup/) | Setup guides for Windows and Mac, troubleshooting, and the optional free AI route |
+| [`section-00-start-here/`](section-00-start-here/) | Section 0 assignment: **My First Live Server** |
+| [`community_contributions/`](community_contributions/) | Your own work, shared with other learners as a pull request |
+| `Linux for DevOps Engineers/`, `Git & GitHub for DevOps/` | Lab notes for the Linux and Git sections. They are being updated to the new course structure. |
 
-### 📂 **1. Lectures & Theory**  
-- Each lecture has a **corresponding markdown file** (`Lecture-xx.md`) with:  
-  - Concepts explained in depth   
-  - Best practices  
+More section folders are added as the course is updated.
 
-### 🛠 **2. Hands-on Exercises**  
-- Step-by-step practical labs  
-- Real-world DevOps workflows  
+## The projects
 
-### 📝 **3. Assignments**  
-- Each section has **assignments** to test your knowledge  
-- Solutions available for reference  
+You deploy these applications during the course. Each one has its own repository:
 
-### ✅ **4. Quizzes**  
-- Self-assessment quizzes  
-- Multiple-choice questions (MCQs)  
-- Helps reinforce learning  
+| Project | What it is |
+|---|---|
+| [Book Review App](https://github.com/pravinmishraaws/book-review-app) | A three-tier app: Next.js frontend, Node.js backend, MySQL database |
+| [Mini Finance](https://github.com/pravinmishraaws/mini_finance) | A static finance dashboard: HTML, CSS and JavaScript |
+| [React App](https://github.com/pravinmishraaws/my-react-app) | A React frontend that is built before it is served |
+| [EpicBook](https://github.com/pravinmishraaws/theepicbook) | An online bookshop on Node.js with a MySQL database |
+| [Portfolio website](https://github.com/pravinmishraaws/Pravin-Mishra-Portfolio) | A static personal website |
 
----
+## How every section works
 
-## **📂 Repository Structure**  
+**Learn** the idea, do the **lab**, complete the **assignment**, push it to **GitHub** with a README, and **practise** until you can do it without the video.
 
-```plaintext
-📦 DevOps-Zero-to-Hero-Docker-K8s-Azure-CI-CD-Projects
- ┣ 📜 README.md               # Course overview
- ┣ 📂 01_Introduction_Basics
- ┣ 📂 02_Git_GitHub
- ┃  ┣ 📜 Lecture-04-Git-Intro.md     # Introduction to Git & Version Control
- ┣ 📂 03_DevOps_Fundamentals
- ┃  ┣ 📜 Lecture-10-DevOps-Intro.md  # What is DevOps? Why it matters?
- ┃  ┣ 📜 Lecture-11-Agile-Scrum.md   # Scrum & Agile for DevOps
- ┃  ┗ 📜 Quiz-03.md                  # Quiz 3 - DevOps Fundamentals
- ┗ 📜 Resources.md                    # Additional references & best practices
-```
+## Cost
 
----
-
-## **🚀 How to Use This Repository?**  
-
-1️⃣ **Follow the Lectures** 📚  
-- Start with `Lecture-xx.md` and move sequentially.  
-
-2️⃣ **Practice Hands-on Labs** 🛠  
-- Complete each `Hands-on-xx.md` file alongside the Udemy videos.  
-
-3️⃣ **Solve Assignments** 📝  
-- Try the assignments before checking solutions.  
-
-4️⃣ **Test Your Knowledge with Quizzes** ✅  
-- Attempt `Quiz-xx.md` after each section.  
-
----
-
-## **📢 Need Help?**  
-- **Ask in Udemy's Q&A section**  
-- **Open an issue in this repository**  
-
-🚀 **Happy Learning & Keep Practicing!** 🚀 
+You use AWS and Azure in this course. Set a budget alert before you create anything (Section 0 shows you how), and stop or delete what you create at the end of every hands-on lecture. Cloud prices and free-tier rules change, so always check the latest details on the AWS and Azure websites.
