@@ -28,6 +28,18 @@ Here you find everything you need for the labs and assignments: setup guides, on
 
 More section folders are added as the course is updated.
 
+## Found something out of date?
+
+Cloud consoles and tools change. If a command no longer works, a screen looks different, or a step is not clear, fix it with a **pull request** to this repository. You learn how in the **Git & GitHub** section.
+
+1. **Fork** this repository and make your change in your fork.
+2. Open a pull request with a clear title, for example `Fix: AWS budget step — new button name`.
+3. In the description, say what changed, where you saw it, and the date you checked.
+
+Never include secrets in a pull request: no keys, passwords, tokens or account IDs.
+
+To share your own project work instead, see [`community_contributions/`](community_contributions/).
+
 ## The projects
 
 You deploy these applications during the course. Each one has its own repository:
