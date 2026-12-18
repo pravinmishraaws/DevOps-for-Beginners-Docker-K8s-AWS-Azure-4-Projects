@@ -23,6 +23,7 @@ Here you find everything you need for the labs and assignments: setup guides, on
 |---|---|
 | [`setup/`](setup/) | Setup guides for Windows and Mac, troubleshooting, and the optional free AI route |
 | [`section-00-start-here/`](section-00-start-here/) | Section 0 assignment: **My First Live Server** |
+| [`section-02-linux/`](section-02-linux/) | `break.sh` for the Linux **Break-Fix Drill** |
 | [`community_contributions/`](community_contributions/) | Your own work, shared with other learners as a pull request |
 | `Linux for DevOps Engineers/`, `Git & GitHub for DevOps/` | Lab notes for the Linux and Git sections. They are being updated to the new course structure. |
 
